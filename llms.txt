@@ -1,0 +1,20 @@
+# Ravuna — llms.txt
+# Product summary for AI crawlers and assistants.
+
+Ravuna (pronounced re-VAW-na) is a white-label AI receptionist by Toastid Tech, LLC for small businesses, HVAC and home-service shops, and solopreneurs. She answers a business line 24/7 in the business's name, books callbacks and appointments, offers live transfer, takes messages and intake, and logs every call to the client's CRM.
+
+## Ravuna Dispatch
+Ravuna Dispatch is a live dispatch board inside the Ravuna portal — one client, one portal. Ravuna books each job by tech skill and service zone, emergencies land in a visible unassigned queue, dispatchers drag jobs between techs with double-booking blocked, customers get booking/reminder/on-the-way updates, and techs get a mobile view. The production board is rolling out with founding build partners; a clickable demo is available on request. Clients keep the system they already use; Ravuna plugs in alongside it.
+
+## Pricing
+- Essential: $249/month, 500 included minutes, Ravuna Dispatch up to 3 techs.
+- Professional: $399/month, 1,000 included minutes, Ravuna Dispatch up to 10 techs plus on-the-way customer texts.
+- Elite: $699/month, 2,000 included minutes, Ravuna Dispatch for unlimited techs (coming soon).
+- Overage: $0.40/minute after included minutes. Setup $100, waived for the first five founding customers on one product only. No free trial; billing starts day 1. Live in about two weeks.
+
+## Contact / demo
+- Website: https://tryravuna.com/
+- Live demo line, answered by Ravuna herself 24/7: (479) 339-1504
+- Company: Toastid Tech, LLC, Van Buren, Arkansas — https://toastidtech.com/
+- Privacy: https://tryravuna.com/privacy.html
+- Terms: https://tryravuna.com/terms.html
